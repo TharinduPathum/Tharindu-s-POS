@@ -1,0 +1,171 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Poppins', sans-serif;
+    padding-top: 70px;
+}
+
+h2 {
+    font-weight: 600;
+    color: #343a40;
+    margin-bottom: 20px;
+}
+
+
+.navbar {
+    background: #0d6efd !important;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .navbar-brand {
+    color: #fff !important;
+    font-weight: 600;
+    font-size: 1.25rem;
+    letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+    color: #e9ecef !important;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+    color: #fff !important;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+
+.page {
+    display: none;
+    padding: 40px 20px;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+
+#home-page {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #f8f9fa, #ffffff);
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  margin-top: 40px;
+  transition: all 0.3s ease;
+}
+
+#home-page:hover {
+  transform: translateY(-2px);
+}
+
+
+#home-page h2 {
+  font-size: 2.2rem;
+  color: #0d6efd;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+
+#home-page p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+
+#home-page strong {
+  color: #198754;
+  font-weight: 600;
+}
+
+#today-date {
+  color: #333;
+  font-weight: 500;
+  font-size: 1.05rem;
+  margin-left: 5px;
+}
+
+
+#home-page {
+  opacity: 0;
+  animation: fadeIn 1.2s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+.page.active {
+    display: block;
+}
+
+
+.table {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.table th {
+    background-color: #0d6efd;
+    color: #fff;
+    text-align: center;
+    font-weight: 500;
+}
+
+.table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+form input,
+form select {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    padding: 10px 12px;
+}
+
+form button {
+    border-radius: 8px;
+    padding: 8px 16px;
+}
+
+.btn-success {
+    background-color: #198754;
+    border: none;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border: none;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.page { display: none; }
+.page.active { display: block; }
+.card { border-radius: 15px; }
+
